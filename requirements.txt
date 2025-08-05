@@ -1,0 +1,5 @@
+# Add your project dependencies here
+langchain
+langchain-openai
+langchain-mistralai
+python-dotenv
